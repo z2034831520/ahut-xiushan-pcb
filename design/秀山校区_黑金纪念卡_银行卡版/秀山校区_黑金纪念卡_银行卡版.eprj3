@@ -47,15 +47,6 @@
       }
     },
     "pcbs": {
-      "6eacb2dbe3f583a0": {
-        "uuid": "6eacb2dbe3f583a0",
-        "title": "PCB1",
-        "board": "f58f1bc0c85fd4b6",
-        "parent_uuid": "",
-        "source": "",
-        "version": "1797640374524",
-        "updateTime": 1797640374524
-      },
       "18c300acda4f2e92": {
         "uuid": "18c300acda4f2e92",
         "title": "PCB3",
